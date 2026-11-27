@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"><item android:id="@+id/adminUtilisateursFragment" android:icon="@drawable/ic_people" android:title="Utilisateurs"/><item android:id="@+id/adminBadgesFragment" android:icon="@drawable/ic_trophy" android:title="Badges"/><item android:id="@+id/adminDashboardFragment" android:icon="@drawable/ic_dashboard" android:title="Dashboard"/><item android:id="@+id/profilFragment" android:icon="@drawable/ic_person" android:title="Profil"/></menu>

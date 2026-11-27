@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/MicroCours.iml" filepath="$PROJECT_DIR$/.idea/modules/MicroCours.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/app/MicroCours.app.iml" filepath="$PROJECT_DIR$/.idea/modules/app/MicroCours.app.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/app/MicroCours.app.androidTest.iml" filepath="$PROJECT_DIR$/.idea/modules/app/MicroCours.app.androidTest.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/app/MicroCours.app.main.iml" filepath="$PROJECT_DIR$/.idea/modules/app/MicroCours.app.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/app/MicroCours.app.unitTest.iml" filepath="$PROJECT_DIR$/.idea/modules/app/MicroCours.app.unitTest.iml" />
+    </modules>
+  </component>
+</project>
